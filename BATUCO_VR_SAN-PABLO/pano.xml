@@ -1,0 +1,193 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tour appversion="7.1.7" apprev="20981" start="node12" hassounds="0">
+  <panorama id="node12">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node12/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-179.799" fovmode="2">
+      <start pan="-160" tilt="-25" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="-179.799" customnodeid="" nodeid="node12" title="Living" description="" author="" copyright="" comment="" tags="Planta_Baja" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="01" pan="-87.03" url="{node11}" tilt="0.51" title="Comedor" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="03" pan="-337.72" url="{node15}" tilt="32.63" title="Dormitorio &#xa;Simple" description="" skinid="ht_node_Anim" target="-38.0/-17.0/100.0"/>
+      <hotspot id="02" pan="-47.31" url="{node10}" tilt="1.27" title="Cocina" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node11">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node11/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-179.89" fovmode="2">
+      <start pan="170" tilt="-14" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="-179.89" customnodeid="" nodeid="node11" title="Comedor" description="" author="" copyright="" comment="" tags="Planta_Baja" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="06" pan="-359.42" url="{node10}" tilt="3.43" title="Cocina" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="04" pan="-261.4" url="{node12}" tilt="-1.91" title="Living" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="05" pan="-282.03" url="{node15}" tilt="16.85" title="Dormitorio &#xa;Simple" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node10">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node10/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-179.982" fovmode="2">
+      <start pan="0" tilt="-12" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="-179.982" customnodeid="" nodeid="node10" title="Cocina" description="" author="" copyright="" comment="" tags="Planta_Baja" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="08" pan="-230.06" url="{node12}" tilt="3.2" title="Living" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="09" pan="-181.2" url="{node11}" tilt="1.37" title="Comedor" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="07" pan="-246.65" url="{node15}" tilt="14.86" title="Dormitorio &#xa;Simple" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node13">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node13/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="179.98" fovmode="2">
+      <start pan="-33" tilt="-15" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="179.98" customnodeid="" nodeid="node13" title="Baño &#xa;Principal" description="" author="" copyright="" comment="" tags="Planta_Alta" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="Point01" pan="-82.15" url="{node16}" tilt="2.88" title="Dormitorio &#xa;Principal" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node14">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node14/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-179.874" fovmode="2">
+      <start pan="5" tilt="-20" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="-179.874" customnodeid="" nodeid="node14" title="Dormitorio &#xa;Doble" description="" author="" copyright="" comment="" tags="Planta_Alta" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="Point01" pan="-246.79" url="{node12}" tilt="0.91" title="Living" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node15">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node15/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="-180.435" fovmode="2">
+      <start pan="-30" tilt="-30" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="-180.435" customnodeid="" nodeid="node15" title="Dormitorio &#xa;Simple" description="" author="" copyright="" comment="" tags="Planta_Alta" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="Point01" pan="-150.55" url="{node14}" tilt="0.51" title="Dormitorio &#xa;Doble" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="Point02" pan="-160.99" url="{node16}" tilt="0.65" title="Dormitorio &#xa;Principal" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <panorama id="node16">
+    <input levelbiashidpi="1.000" leveltileurl="tiles/node16/cf_%c/l_%l/c_%x/tile_%y.jpg" levelingpitch="0" overlap="1" levelingroll="0" levelbias="0.400" leveltilesize="510" width="3000" height="3000">
+      <level predecode="0" width="3000" height="3000" preload="0"/>
+      <level predecode="0" width="1500" height="1500" preload="0"/>
+      <level predecode="0" width="750" height="750" preload="0"/>
+      <level predecode="1" width="375" height="375" preload="1"/>
+      <preview color="0x808080" strip="1"/>
+    </input>
+    <view pannorth="180.343" fovmode="2">
+      <start pan="-130" tilt="-20" projection="4" fov="80"/>
+      <flyin pan="0" tilt="-90" projection="9" fov="170"/>
+      <min pan="0" fovpixel="2" tilt="-90"/>
+      <max pan="360" tilt="90" scaletofit="1" fov="140" fovstereographic="330" fovfisheye="360"/>
+    </view>
+    <userdata info="" source="" datetime="" heading="180.343" customnodeid="" nodeid="node16" title="Dormitorio &#xa;Principal" description="" author="" copyright="" comment="" tags="Planta_Alta" latitude="" longitude=""/>
+    <hotspots wordwrap="1" width="180" height="20" smoothmovement="0">
+      <label wordwrap="1" enabled="1" backgroundcolor="0xffffff" bordercolor="0x000000" textcolor="0x000000" textalpha="1" backgroundalpha="1" borderradius="1" borderalpha="1" width="180" height="20" background="1" border="1"/>
+      <polystyle backgroundalpha="0.25098" borderalpha="1" backgroundcolor="0x0000ff" bordercolor="0x0000ff" mode="0" handcursor="1"/>
+      <hotspot id="Point01" pan="-187.82" url="{node13}" tilt="4.15" title="Baño &#xa;Principal" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="Point02" pan="-336.83" url="{node15}" tilt="-1.19" title="Dormitorio &#xa;Simple" description="" skinid="ht_node_Anim" target=""/>
+      <hotspot id="Point03" pan="-323.46" url="{node12}" tilt="-24.3" title="Living" description="" skinid="ht_node_Anim" target=""/>
+    </hotspots>
+    <media/>
+    <transition type="crossdissolve" zoomspeed="2" enabled="1" blendtime="1" softedge="0" zoomoutpause="1" zoomin="0" blendcolor="0x000000" zoomafteroutfov="40" delay="none" zoomafterinfov="140" zoomout="0" zoomfov="40"/>
+    <animation syncanimationwithvideo="0" useinautorotation="0" clipsrandom="0" animsequence="Animation01"/>
+    <control hideabout="0" simulatemass="1" contextvr="1" lockedmouse="0" zoomcentercursor="1" invertwheel="0" sensitivity="8" rubberband="0" speedwheel="1" lockedwheel="0" dblclickfullscreen="0" invertcontrol="1" contextprojections="0" lockedkeyboard="0" lockedkeyboardzoom="0" contextfullscreen="1"/>
+  </panorama>
+  <masternode>
+    <userdata title="" description="" author="" copyright="" comment="" tags=""/>
+    <animationsequences>
+      <sequence title="Animation01"/>
+    </animationsequences>
+  </masternode>
+</tour>
